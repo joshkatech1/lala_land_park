@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Video Showcase</title>
+    <link rel="stylesheet" href="../static/css/video.css">
+</head>
+<body>
+    <div class="page-bg"></div>
+    <div class="container">
+        <a href="landing.html" class="btn-back">Back To Menu</a>
+        <h2>Project Video Showcase</h2>
+        <p class="subtitle">Tap any video to watch in full-screen</p>
+
+        <!-- GRID WITH 2 VIDEOS -->
+        <div class="video-grid">    
+        
+            <!-- Video 1 -->
+            <div class="grid-item" onclick="openVideo('https://res.cloudinary.com/gbms83mw/video/upload/v1795249747/Tinuola_Homes.mp4')">
+                <div class="thumb-box">
+                    <img src="../static/media/pic1.jpg" alt="Video 1">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="caption">Video 1: Architectural Walkthrough</div>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="grid-item" onclick="openVideo('../static/media/video2.mp4')">
+                <div class="thumb-box">
+                    <img src="../static/media/pic2.jpg" alt="Video 2">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="caption">Video 2: Smart Automation Demo</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PURE BLACK FULL-SCREEN PLAYER -->
+    <div id="videoLightbox" class="video-lightbox">
+        <span class="close-btn" onclick="closeVideo()">&times;</span>
+        <video id="fullVideo" controls playsinline></video>
+    </div>
+
+    <footer><p>&copy; 2026 Joshka Technology. All rights reserved.</p></footer>
+
+    <script src="../static/js/video.js"></script>
+</body>
+</html>

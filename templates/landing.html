@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lala Land Park</title>
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../static/media/logo.png">
+    <link rel="stylesheet" href="../static/css/landing.css">
+</head>
+<body>
+
+    <!-- BACKGROUND VIDEO FROM WEB LINK -->
+    <video id="bg-video" autoplay loop muted playsinline crossorigin="anonymous">
+        <source src="PASTE_YOUR_DIRECT_MP4_LINK_HERE" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+
+    <!-- TOP CORNER DESCRIPTIONS & CENTER TITLE -->
+    <div class="top-left-text">Smart Building Automation<br>Lagos, Nigeria</div>
+    <h2>Lala Land Park</h2>
+    <div class="top-right-text">Luxury Living &<br>Intelligent Control</div>
+
+    <!-- NAVIGATION MENU -->
+    <div class="menu-container">
+        <a href="index.html" class="btn-nav">💡 Light Button</a>
+        <a href="photos.html" class="btn-nav">🖼️ Pictures Button</a>
+        <a href="video.html" class="btn-nav">🎬 Video Button</a>
+    </div>
+
+    <!-- SOUND TOGGLE -->
+    <button class="sound-btn" id="soundToggle" onclick="toggleAudio()">🔇 Unmute Audio</button>
+
+    <script src="../static/js/landing.js"></script>
+</body>
+</html>

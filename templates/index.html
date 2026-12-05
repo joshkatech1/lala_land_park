@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lala Land Park - Smart Controller</title>
+    <link rel="stylesheet" href="../static/css/index.css">
+</head>
+<body>
+    <a href="landing.html" class="btn-back">Back To Menu</a>
+
+    <!-- LOCAL FOLDER BACKGROUND IMAGES -->
+    <div class="bg-slideshow">
+        <div class="slide active" style="background-image: url('../static/media/pic1.jpg');"></div>
+        <div class="slide" style="background-image: url('../static/media/pic2.jpg');"></div>
+        <div class="slide" style="background-image: url('../static/media/pic3.jpg');"></div>
+        <div class="slide" style="background-image: url('../static/media/pic4.jpg');"></div>
+    </div>
+    <div class="bg-overlay"></div>
+
+    <!-- Main Content Panel Wrapper -->
+    <div class="container">
+        <h2>Lala Land Park — ESP32-C3 Controller</h2>
+        <div id="status">Connecting to Secure Firebase Cloud...</div>
+
+        <!-- 4 LED Buttons Grid -->
+        <div class="grid" id="led-grid"></div>
+
+        <!-- Master Controls -->
+        <div class="master-controls">
+            <button class="btn-master-on" onclick="sendMaster('ALL_ON')">Turn ALL ON</button>
+            <button class="btn-master-off" onclick="sendMaster('ALL_OFF')">Turn ALL OFF</button>
+        </div>
+
+        <!-- Dynamic Light Controls -->
+        <div class="dynamic-controls">
+            <button id="btn-chaser" class="btn-dynamic" onclick="toggleChaser()">Dynamic Chaser: OFF</button>
+            <button id="btn-speed" class="btn-speed" onclick="toggleSpeed()">Speed: 1x</button>
+        </div>
+    </div>
+
+        <!-- Footer Component -->
+    <footer>
+        <p>&copy; 2026 Joshka Technology. All rights reserved.</p>
+        <p>Model Designed by ODK Models</p>
+    </footer>
+
+    <script src="../static/js/index.js"></script>
+</body>
+</html>

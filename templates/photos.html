@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Project Photo Showcase</title>
+    <link rel="stylesheet" href="../static/css/photos.css">
+</head>
+<body>
+    <div class="page-bg"></div>
+    <div class="container">
+        <a href="landing.html" class="btn-back">Back To Menu</a>
+        <h2>Project Architecture Showcase</h2>
+        <p class="subtitle">Tap any picture to view full-screen</p>
+
+        <!-- GRID LAYOUT (Copy any grid-item block below to add more photos in the future) -->
+        <div class="photo-grid" id="galleryGrid">
+            <div class="grid-item" onclick="openViewer(0)">
+                <img src="../static/media/pic1.jpg" alt="Infinity Pool">
+                <div class="caption">Infinity Pool & Recreational Lounge</div>
+            </div>
+            <div class="grid-item" onclick="openViewer(1)">
+                <img src="../static/media/pic2.jpg" alt="Night Panorama">
+                <div class="caption">Reportage Tower At Night Overview</div>
+            </div>
+            <div class="grid-item" onclick="openViewer(2)">
+                <img src="../static/media/pic3.jpg" alt="Aerial Approach">
+                <div class="caption">High-Angle Approach & Access Corridors</div>
+            </div>
+            <div class="grid-item" onclick="openViewer(3)">
+                <img src="../static/media/pic4.jpg" alt="Main Facade">
+                <div class="caption">Main Facade Architecture Layout</div>
+            </div>
+            <div class="grid-item" onclick="openViewer(4)">
+                <img src="../static/media/pic5.jpg" alt="Terrace Overview">
+                <div class="caption">Terrace Structural Interface Overview</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FULLSCREEN SWIPE VIEWER (NO ARROWS) -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn" onclick="closeViewer()">&times;</span>
+        <div class="lightbox-img-box" id="swipeZone">
+            <img id="fullImg" src="" alt="Full View">
+        </div>
+        <div class="lightbox-caption" id="fullCaption"></div>
+        <div class="lightbox-hint">Swipe left or right to switch photos • Scroll or pinch to zoom</div>
+    </div>
+
+    <footer><p>&copy; 2026 Joshka Technology. All rights reserved.</p></footer>
+
+    <script src="../static/js/photos.js"></script>
+</body>
+</html>

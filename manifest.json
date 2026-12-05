@@ -1,0 +1,15 @@
+{
+  "name": "Lala Land Park",
+  "short_name": "Lala Land",
+  "start_url": "./templates/landing.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#008CBA",
+  "icons": [
+    {
+      "src": "./static/media/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
