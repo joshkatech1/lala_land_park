@@ -3,47 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Video Showcase</title>
-    <link rel="stylesheet" href="../static/css/video.css">
+    <title>Building Video Showcase</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/videos.css') }}?v=3">
 </head>
 <body>
-    <div class="page-bg"></div>
-    <div class="container">
-        <a href="landing.html" class="btn-back">Back To Menu</a>
-        <h2>Project Video Showcase</h2>
-        <p class="subtitle">Tap any video to watch in full-screen</p>
+    <div class="page-overlay">
+        <div class="header-bar">
+            <a href="/" class="back">⬅ Back to Home</a>
+            <h2>Video Showcase</h2>
+        </div>
 
-        <!-- GRID WITH 2 VIDEOS -->
-        <div class="video-grid">    
-        
-            <!-- Video 1 -->
-            <div class="grid-item" onclick="openVideo('https://go.screenpal.com/watch/cOlhr8naozq')">
-                <div class="thumb-box">
-                    <img src="../static/media/pic1.jpg" alt="Video 1">
-                    <div class="play-icon">▶</div>
+        <div class="video-list">
+            <!-- Video 1: ScreenPal Embed -->
+            <div class="video-card">
+                <div style="position: relative; width: 100%; padding-bottom: 56.25%;">
+                    <iframe 
+                        src="https://screenpal.com" 
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+                        allowfullscreen 
+                        allow="autoplay; encrypted-media *;">
+                    </iframe>
                 </div>
-                <div class="caption">Video 1: Architectural Walkthrough</div>
+                <p class="video-title">Lalaland Long Ad</p>
             </div>
 
-            <!-- Video 2 -->
-            <div class="grid-item" onclick="openVideo('../static/media/video2.mp4')">
-                <div class="thumb-box">
-                    <img src="../static/media/pic2.jpg" alt="Video 2">
-                    <div class="play-icon">▶</div>
+            <!-- Video 2: Replace YOUR_SECOND_ID with your second ScreenPal video ID -->
+            <div class="video-card">
+                <div style="position: relative; width: 100%; padding-bottom: 56.25%;">
+                    <iframe 
+                        src="https://screenpal.com" 
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+                        allowfullscreen 
+                        allow="autoplay; encrypted-media *;">
+                    </iframe>
                 </div>
-                <div class="caption">Video 2: Smart Automation Demo</div>
+                <p class="video-title">Building Showcase Video 2</p>
             </div>
         </div>
     </div>
-
-    <!-- PURE BLACK FULL-SCREEN PLAYER -->
-    <div id="videoLightbox" class="video-lightbox">
-        <span class="close-btn" onclick="closeVideo()">&times;</span>
-        <video id="fullVideo" controls playsinline></video>
-    </div>
-
-    <footer><p>&copy; 2026 Joshka Technology. All rights reserved.</p></footer>
-
-    <script src="../static/js/video.js"></script>
 </body>
 </html>
